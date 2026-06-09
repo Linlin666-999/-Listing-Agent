@@ -57,3 +57,11 @@ assets/
 *.notes
 
 .idea/
+
+chroma_vector_db/
+milvus-data/
+
+# 向量数据库持久化文件
+chroma_vector_db/
+*.sqlite3
+*.sqlite
