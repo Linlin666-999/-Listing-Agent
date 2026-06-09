@@ -1,0 +1,59 @@
+# 虚拟环境
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+
+# 模型、大文件
+*.bin
+*.gguf
+*.pth
+milvus-data/
+ollama-models/
+
+# 日志缓存
+logs/
+*.log
+.cache/
+
+# 系统、IDE文件
+.DS_Store
+.vscode/
+.idea/
+*.env
+.env.local
+
+# Word/Excel/PDF/笔记文档
+*.docx
+*.doc
+*.xlsx
+*.xls
+*.pdf
+*.ppt
+*.pptx
+*.mdx
+*.txt
+# 自定义素材文件夹（如果你的素材统一放一个文件夹，直接写文件夹名）
+materials/
+docs/
+素材/
+文档/
+# 图片素材（如果连截图素材也不想传）
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+assets/
+# 压缩包资料
+*.zip
+*.rar
+*.7z
+*.tar
+# 表格、备忘录、草稿
+*.csv.bak
+*.notes
+
+.idea/

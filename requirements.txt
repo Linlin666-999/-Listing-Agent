@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+langchain
+langgraph
+langchain-milvus
+pymilvus
+sentence-transformers
+torch
+transformers
+pydantic
+python-dotenv
+requests

@@ -1,0 +1,15 @@
+services:
+  milvus:
+    image: milvusdb/milvus:v2.4.10
+    container_name: milvus-standalone
+    ports:
+      - "127.0.0.1:19530:19530"
+      - "127.0.0.1:9091:9091"
+    volumes:
+      - milvus_data:/var/lib/milvus
+    environment:
+      ETCD_USE_EMBED: "true"
+    restart: always
+
+volumes:
+  milvus_data:
